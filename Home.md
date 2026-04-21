@@ -10,6 +10,7 @@
 |---|---|
 | **New here?** | Start with the [[Installation Guide]] |
 | **Using a tool?** | See the tool pages below |
+| **Wondering what order to run things?** | See [[Best Practices]] |
 | **Something broke?** | Go to [[Troubleshooting]] |
 | **Download** | [Latest Release](https://github.com/hombreplata-cpu/rekordbocks/releases/latest) |
 | **Source code** | [GitHub Repository](https://github.com/hombreplata-cpu/rekordbocks) |
